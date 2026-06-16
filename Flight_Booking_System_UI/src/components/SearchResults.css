@@ -1,0 +1,112 @@
+/* Modernized Search Results CSS */
+.search-results-container {
+  background: #ffffff;
+  padding: 2.5rem 2rem 2.5rem 2rem;
+  border-radius: 22px;
+  box-shadow: 0 8px 32px rgba(55,87,198,0.13);
+  min-width: 350px;
+  max-width: 900px;
+  margin: 2.5rem auto;
+  animation: fadeIn 0.5s;
+  position: relative;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: none;}
+}
+.back-btn {
+  background: linear-gradient(90deg, #2563eb 60%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 2.6rem;
+  height: 2.6rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.10);
+}
+.back-btn:hover {
+  background: #000000;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+.results-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+.result-card {
+  background: linear-gradient(135deg, #f4f9ff 70%, #cfd1d8 100%);
+  border-radius: 18px;
+  box-shadow: 0 6px 24px rgba(55,87,198,0.10);
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  transition: transform 0.22s, box-shadow 0.22s;
+  animation: fadeIn 0.7s;
+  border: 1.5px solid #dadfeb;
+  position: relative;
+  overflow: hidden;
+}
+.result-card:hover {
+  transform: translateY(-8px) scale(1.025);
+  box-shadow: 0 12px 36px rgba(55,87,198,0.18);
+  border-color: #2563eb;
+}
+.result-card h3 {
+  color: #2563eb;
+  margin-bottom: 0.7rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.result-card p {
+  margin: 0.25rem 0;
+  color: #222;
+  font-size: 1.08rem;
+}
+.book-btn {
+  background: linear-gradient(90deg, #ff5757 60%, #ff8a65 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem 2.2rem;
+  font-size: 1.13rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(255,87,87,0.10);
+  outline: none;
+  letter-spacing: 0.5px;
+}
+.book-btn:hover {
+  background: linear-gradient(90deg, #e53e3e 60%, #ff7043 100%);
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px rgba(255,87,87,0.13);
+}
+.loader, .error, .no-results {
+  margin: 2.5rem 0;
+  text-align: center;
+  font-size: 1.2rem;
+}
+.error { color: #e53e3e; }
+.no-results { color: #2563eb; }
+
+/* Add a subtle highlight for price */
+.result-card p strong {
+  color: #ff5757;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .search-results-container {
+    padding: 1.2rem 0.5rem;
+    border-radius: 12px;
+  }
+  .results-list {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  .result-card {
+    padding: 1.2rem 0.7rem 1rem 0.7rem;
+    border-radius: 10px;
+  }
+}

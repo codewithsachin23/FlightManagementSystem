@@ -1,0 +1,133 @@
+/* Modern Profile Container */
+.profile-containerr {
+  max-width: 80vw;
+  margin: 60px auto 0 auto;
+  background: #fefefe;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(37,99,235,0.10);
+  padding: 2.5rem 2rem 2rem 2rem;
+  text-align: center;
+}
+.profile-containerr h2 {
+  color: #2563eb;
+  margin-bottom: 2.2rem;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px rgba(37,99,235,0.07);
+  text-align: center;
+  display: block;
+}
+.profile-cardd {
+  background: #f7faff;
+  border-radius: 14px;
+  padding: 2rem 1.2rem 1.2rem 1.2rem;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.07);
+  display: inline;
+  gap: 1.1rem;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.profile-fields-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.1rem 2.2rem;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.profile-field {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.5rem;
+  padding: 0.7rem 0.5rem;
+  border-bottom: none;
+  font-size: 1.08rem;
+  background: none;
+  min-width: 180px;
+}
+.profile-field label {
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 1.07rem;
+  margin-right: 0.3rem;
+  text-align: left;
+}
+.profile-field p {
+  margin: 0;
+  color: #222;
+  font-weight: 500;
+  text-align: left;
+}
+.profile-field input {
+  border: 1.5px solid #e3eaff;
+  border-radius: 7px;
+  padding: 0.5rem 1rem;
+  font-size: 1.05rem;
+  width: 120px;
+  background: #fff;
+  color: #222;
+  font-weight: 500;
+  transition: border 0.18s;
+}
+.profile-field input:focus {
+  border: 1.5px solid #2563eb;
+  outline: none;
+}
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.2rem;
+  width: 100%;
+}
+.profile-actions button {
+  background: linear-gradient(90deg, #2563eb 60%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.7rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.10);
+}
+.profile-actions button:hover {
+  background: linear-gradient(90deg, #1d4ed8 60%, #2563eb 100%);
+  transform: scale(1.04);
+}
+.profile-actions .cancel-btn {
+  background: #e53e3e;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.7rem 1.7rem;
+  box-shadow: 0 2px 8px rgba(229,62,62,0.10);
+  transition: background 0.18s, transform 0.18s;
+}
+.profile-actions .cancel-btn:hover {
+  background: #b91c1c;
+  transform: scale(1.04);
+}
+@media (max-width: 600px) {
+  .profile-container {
+    padding: 1.2rem 0.5rem;
+    border-radius: 10px;
+  }
+  .profile-card {
+    padding: 1.2rem 0.5rem 0.5rem 0.5rem;
+  }
+  .profile-fields-inline {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .profile-field label, .profile-field p {
+    font-size: 0.98rem;
+  }
+  .profile-field input {
+    font-size: 0.98rem;
+    width: 100%;
+  }
+}

@@ -1,0 +1,327 @@
+.navbar {
+  background: #f8f9fA;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem 2.5rem 0.7rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  position: relative;
+  z-index: 200;
+  box-sizing: border-box;
+  min-height: 64px;
+}
+
+.navbar-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.navbar-brand {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+
+.navbar-sub {
+  font-size: 0.95rem;
+  color: #7b8191;
+  margin-top: 0.1rem;
+  margin-left: 2px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li {
+  position: relative;
+  font-size: 1.08rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link-btn {
+  background: none;
+  border: none;
+  color: #5a5a5a;
+  font-size: 1.08rem;
+  font-weight: 500;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: color 0.2s;
+  border-radius: 6px;
+  z-index: 1;
+}
+
+.nav-link-btn:hover,
+.navbar-links li.active .nav-link-btn {
+  color: #3757c6;
+  background: #f2f6ff;
+}
+
+.navbar-links li .nav-underline {
+  display: block;
+  height: 3px;
+  width: 0;
+  background: #3757c6;
+  border-radius: 2px;
+  margin: 0.15rem auto 0 auto;
+  transition: width 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+.navbar-links li.active .nav-underline,
+.navbar-links li:hover .nav-underline {
+  width: 70%;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.navbar-contact-btn {
+  background: linear-gradient(90deg, #3757c6 60%, #4f8cff 100%);
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 1.7rem;
+  padding: 0.55rem 1.7rem;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.10);
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+  outline: none;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+.navbar-contact-btn.login {
+  background: linear-gradient(90deg, #3757c6 60%, #4f8cff 100%);
+}
+
+.navbar-contact-btn.signup {
+  background: linear-gradient(90deg, #fff 0%, #4f8cff 100%);
+  color: #3757c6;
+  border: 2px solid #4f8cff;
+}
+
+.navbar-contact-btn:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px rgba(55,87,198,0.13);
+  filter: brightness(1.08);
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.2rem 1rem;
+    min-height: unset;
+  }
+  .navbar-links {
+    gap: 1.2rem;
+    margin-top: 1rem;
+  }
+  .navbar-contact-btn {
+    margin-top: 1rem;
+    width: 100%;
+    text-align: center;
+  }
+}
+.profile-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.profile-i{ 
+  width: 24px;         /* Set desired width */
+  height: 24px;        /* Set desired height */
+  object-fit: cover;   /* Ensures the image doesn't distort */
+  border-radius: 50%;  /* Makes it circular */
+  margin-right: 8px;   /* Adds space between image and text */
+  vertical-align: middle
+
+}
+.profile-icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+}
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* Modern Sidebar Styles for Navbar */
+
+.profile-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100vh;
+  background: linear-gradient(135deg, #f7faff 70%, #eaf1ff 100%);
+  box-shadow: -4px 0 24px rgba(55,87,198,0.13);
+  z-index: 1100;
+  padding: 2.2rem 2rem 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transform: translateX(100%);
+  animation: sidebar-slide-in 0.45s cubic-bezier(.68,-0.55,.27,1.55) forwards;
+  border-top-left-radius: 18px;
+  border-bottom-left-radius: 18px;
+}
+
+@keyframes sidebar-slide-in {
+  from { transform: translateX(100%); opacity: 0.3; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+.profile-sidebar.slide-in {
+  transform: translateX(0);
+}
+
+.close-btn {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  background: none;
+  border: none;
+  font-size: 2.1rem;
+  color: #3757c6;
+  cursor: pointer;
+  transition: color 0.2s, transform 0.2s;
+  z-index: 1200;
+}
+.close-btn:hover {
+  color: #e53e3e;
+  transform: rotate(90deg) scale(1.2);
+}
+
+/* Sidebar header with user name and avatar */
+.profile-sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 2.2rem;
+  margin-top: 0.5rem;
+}
+.profile-avatar img {
+ width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+.profile-sidebar h3,
+.profile-sidebar-header .profile-name {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #000000;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.profile-namee{
+  color: #000000;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.profile-options {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  flex: 1 1 auto;
+}
+
+.profile-options li {
+  font-size: 1.12rem;
+  color: #222;
+  padding: 1rem 0.7rem;
+  border-radius: 10px;
+  margin-bottom: 0.7rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, transform 0.18s;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 500;
+  position: relative;
+  left: 0;
+}
+
+.profile-options li:hover {
+  background: linear-gradient(90deg, #3757c6 10%, #4f8cff 100%);
+  color: #fff;
+  transform: translateX(6px) scale(1.04);
+  box-shadow: 0 2px 12px rgba(55,87,198,0.09);
+}
+
+/* Logout button at the bottom */
+.sidebar-logout-btn {
+  width: 100%;
+  margin-top: auto;
+  background: linear-gradient(90deg, #e53e3e 60%, #ff6b6b 100%);
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 0.85rem 0;
+  box-shadow: 0 2px 8px rgba(229,62,62,0.10);
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+  outline: none;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.sidebar-logout-btn:hover {
+  background: linear-gradient(90deg, #c62828 60%, #ff5252 100%);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(229,62,62,0.13);
+}
+
+@media (max-width: 600px) {
+  .profile-sidebar {
+    width: 90vw;
+    padding: 1.2rem 1rem 1rem 1.2rem;
+  }
+  .profile-sidebar-header .profile-name {
+    font-size: 1.05rem;
+  }
+  .profile-avatar {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+  .close-btn {
+    top: 10px;
+    right: 12px;
+    font-size: 1.7rem;
+  }
+}

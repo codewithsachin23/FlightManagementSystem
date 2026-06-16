@@ -1,0 +1,148 @@
+.footer {
+  background: #101c3a;
+  color: #e0e6f7;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem 1rem 1rem;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+  margin: 0 1.5rem 1.5rem 0;
+  min-width: 180px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: #fff;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.7rem;
+}
+
+.footer-section ul li a {
+  color: #e0e6f7;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-section ul li a:hover {
+  color: #ffeb3b;
+}
+
+.footer-socials {
+  margin-top: 1.5rem;
+}
+
+.footer-socials span {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #192447;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #fff;
+  transition: background 0.2s;
+}
+.footer-icon.fb::before {
+  content: '\f09a'; /* FontAwesome Facebook */
+  font-family: 'Font Awesome 5 Brands';
+}
+.footer-icon.x::before {
+  content: '\e61b'; /* FontAwesome X (Twitter) */
+  font-family: 'Font Awesome 6 Brands';
+}
+.footer-icon.yt::before {
+  content: '\f167'; /* FontAwesome YouTube */
+  font-family: 'Font Awesome 5 Brands';
+}
+.footer-icon:hover {
+  background: #23305a;
+}
+
+.footer-payments {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.pm {
+  display: inline-block;
+  width: 48px;
+  height: 32px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.pm.visa {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png');
+}
+.pm.mc {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png');
+}
+.pm.applepay {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg');
+}
+.pm.paypal {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg');
+}
+.pm.paypak {
+  background-image: url('https://seeklogo.com/images/P/paypak-logo-6B8B6B6B2B-seeklogo.com.png');
+}
+
+.footer-bottom {
+  border-top: 1px solid #23305a;
+  text-align: center;
+  padding: 1.2rem 0 1rem 0;
+  font-size: 1rem;
+  color: #b0b8d8;
+  opacity: 0.8;
+  margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem 1rem 1rem 1rem;
+  }
+  .footer-section {
+    margin-right: 0;
+    margin-bottom: 2rem;
+  }
+}

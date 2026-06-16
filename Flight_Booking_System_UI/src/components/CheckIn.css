@@ -1,0 +1,254 @@
+.checkin-container {
+  max-width: 80vw;
+  margin: 60px auto 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2.5rem 2rem 2rem 2rem;
+  text-align: center;
+}
+.checkin-container h2 {
+  color: #2563eb;
+  margin-bottom: 1.2rem;
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px rgba(37,99,235,0.07);
+}
+.checkin-subheading {
+  margin-bottom: 1.2rem;
+  color: #000000;
+  background: #fdf7f7;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(255, 255, 255, 0.06);
+  display: inline-block;
+}
+.checkin-form {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.checkin-form input {
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  border: 1.5px solid #e3eaff;
+  font-size: 1.08rem;
+  outline: none;
+  width: 60%;
+}
+.checkin-form button {
+  background: linear-gradient(90deg, #2563eb 60%, #4f8cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.7rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.10);
+}
+.checkin-form button:hover {
+  background: linear-gradient(90deg, #1d4ed8 60%, #2563eb 100%);
+  transform: scale(1.04);
+}
+.booking-details {
+  background: #f7faff;
+  border-radius: 12px;
+  padding: 1.2rem 1rem;
+  margin-top: 1.5rem;
+  text-align: left;
+  font-size: 1.08rem;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.07);
+}
+.booking-details h3 {
+  color: #2563eb;
+  margin-bottom: 0.7rem;
+}
+.checkin-btn {
+  margin-top: 1.2rem;
+  background: linear-gradient(90deg, #ff5757 60%, #ff8a65 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 2.2rem;
+  font-size: 1.13rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(255,87,87,0.10);
+  outline: none;
+  letter-spacing: 0.5px;
+}
+.checkin-btn:hover {
+  background: linear-gradient(90deg, #e53e3e 60%, #ff7043 100%);
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px rgba(255,87,87,0.13);
+}
+.success {
+  color: #388e3c;
+  font-weight: 700;
+  margin-top: 1.2rem;
+  background: #e8f5e9;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  display: inline-block;
+}
+.error {
+  color: #e53e3e;
+  margin-top: 1.2rem;
+  background: #ffeaea;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  display: inline-block;
+}
+.loader {
+  margin: 1.5rem 0;
+  color: #2563eb;
+}
+.option-bar {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+.option-btn {
+  background: #f3f6fd;
+  color: #2563eb;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.7rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(55,87,198,0.07);
+}
+.option-btn.active, .option-btn:focus {
+  background: linear-gradient(90deg, #2563eb 60%, #4f8cff 100%);
+  color: #fff;
+  outline: none;
+}
+.all-checkins-list {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  font-family: 'Segoe UI', sans-serif;
+  color: #1e293b;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.all-checkins-list h3 {
+  color: #1d4ed8;
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  padding-left: 0.75rem;
+}
+
+.checkin-ticket {
+  background: linear-gradient(90deg, #eff6ff, #f8fafc);
+  border-left: 6px solid #e8ebf1;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 12px rgba(59, 130, 246, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s;
+}
+
+.checkin-ticket:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 24px rgba(37, 99, 235, 0.1);
+}
+
+.checkin-ticket span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 1.rem;
+  color: #334155;
+}
+
+.checkin-ticket span strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+/* Smooth entrance animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .all-checkins-list {
+    padding: 1rem 1rem;
+  }
+
+  .checkin-ticket {
+    padding: 0.8rem 1rem;
+  }
+
+  .all-checkins-list h3 {
+    font-size: 1.4rem;
+  }
+  
+}.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px dashed #dbeafe;
+  padding-bottom: 0.5rem;
+}
+
+.ticket-flight {
+  font-size: 1.1rem;
+  color: #fdfdff;
+  font-weight: 700;
+}
+
+.recent-badge {
+  background: #fcfdfe;
+  color: #b08b8b;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  animation: pulseFade 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseFade {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+.ticket-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.6rem 1.2rem;
+  font-size: 0.96rem;
+  margin-top: 0.5rem;
+  color: #334155;
+}
+
+.ticket-time {
+  grid-column: span 2;
+  font-style: italic;
+  color: #475569;
+}

@@ -1,0 +1,105 @@
+.ticket-container {
+  max-width: 600px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  border-left: 6px solid #4BB543;
+}
+
+.ticket-header {
+  background: #f0fdf4;
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #2e7d32;
+}
+
+.ticket-status {
+  font-weight: bold;
+  color: #388e3c;
+  background: #e8f5e9;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.ticket-body {
+  padding: 1.5rem;
+}
+
+.flight-info .route {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+.flight-info .airport {
+  color: #333;
+}
+
+.flight-info .arrow {
+  margin: 0 0.5rem;
+  color: #4BB543;
+}
+
+.flight-meta p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+.passenger-section {
+  margin-top: 1.5rem;
+}
+
+.passenger-section h3 {
+  margin-bottom: 0.5rem;
+  color: #2e7d32;
+}
+
+.passenger-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.passenger-list li {
+  background: #f9f9f9;
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.ticket-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.ticket-footer p {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.home-btn {
+  background: #4BB543;
+  color: #fff;
+  padding: 0.6rem 1.8rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.home-btn:hover {
+  background: #388e3c;
+}

@@ -1,0 +1,29 @@
+/* ✨ Enhanced Loader Overlay */
+.global-loader-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(255, 255, 255, 0.75);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(6px);
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* 🚀 Sleek Animated Spinner */
+.global-loader-spinner {
+  width: 64px;
+  height: 64px;
+  border: 6px solid #e3e8f0;
+  border-top-color: #3757c6;
+  border-radius: 50%;
+  animation: spin 1s cubic-bezier(0.4, 0.2, 0.2, 1) infinite;
+  box-shadow: 0 4px 16px rgba(55, 87, 198, 0.15);
+}
+
+/* 🔄 Smooth Rotation */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,81 @@
+.book-form-modal {
+  position: static;
+  background: none;
+  box-shadow: none;
+  min-width: unset;
+  max-width: unset;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+.book-form-container {
+  background: #fff;
+  padding: 2.2rem 2.5rem 2rem 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  min-width: 650px;
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+}
+.close-btn {
+  position: absolute;
+  top: 12px; right: 16px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+.passenger-row {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+.passenger-row input, .passenger-row select {
+  padding: 0.5rem;
+  border-radius: 7px;
+  border: 1px solid #d0d0d0;
+  font-size: 1rem;
+  flex: 1;
+}
+.remove-btn {
+  background: #ff5757;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  align-self: center;
+}
+.add-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  margin-right: 1rem;
+}
+.submit-btn {
+  background: #43b06e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+.success { color: #43b06e; margin-top: 1rem; }
+.error { color: #e53e3e; margin-top: 1rem; }
